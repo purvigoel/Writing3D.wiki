@@ -7,6 +7,6 @@ We're working to transition the CaveWriting system to the YURT, the Oculus, and 
 
 ##Week Logs  
 
-[[Week 2]]  
+June 29, 2016: [[Week 2]]  
 
-[[Week 1]]
+June 22, 2016: [[Week 1]]
