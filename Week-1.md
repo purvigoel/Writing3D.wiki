@@ -1,4 +1,5 @@
-As of Today:
+As of Today:  
+
 •	Discussed history, goals, and previous work on the project  
 
 •	Begin making adjustments to the old library so it works on the new system  
